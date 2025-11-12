@@ -1,0 +1,216 @@
+/* 🌌 Основной контейнер */
+.liked-wrapper {
+  max-width: 1700px;
+  margin: 80px auto;
+  padding: 50px 30px;
+  font-family: "Inter", sans-serif;
+  transition: all 0.4s ease;
+}
+
+.liked-wrapper.dark {
+  background-color: #0a0a0d;
+  color: #f2f2f2;
+}
+
+/* 🔝 Заголовок */
+.liked-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.liked-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ff4040;
+  text-shadow: 0 0 20px rgba(255, 50, 50, 0.5);
+}
+
+/* 🗑️ Кнопка очистки */
+.liked-clear-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #330000, #a00000);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 22px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.liked-clear-btn:hover {
+  background: linear-gradient(135deg, #ff0000, #b00000);
+  transform: scale(1.02);
+}
+
+/* 💥 Анимация */
+.liked-clear-btn.confirming {
+  animation: pulse 1s infinite alternate;
+}
+
+@keyframes pulse {
+  from { box-shadow: 0 0 5px rgba(255, 0, 0, 0.4); }
+  to { box-shadow: 0 0 25px rgba(255, 0, 0, 0.9); }
+}
+
+/* 🧱 Сетка карточек */
+.liked-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 40px;
+  justify-content: center;
+}
+
+/* 🟥 Карточка товара */
+.liked-card {
+  background: linear-gradient(145deg, #1a1a1d, #111);
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.2);
+  transition: all 0.35s ease;
+}
+
+.liked-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 40px rgba(255, 0, 0, 0.5);
+}
+
+/* ❤️ Кнопка удаления из избранного */
+.liked-remove {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 0, 0, 0.15);
+  border: 2px solid rgba(255, 0, 0, 0.5);
+  border-radius: 50%;
+  font-size: 1.6rem;
+  color: #ff4040;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 3;
+}
+
+.liked-remove:hover {
+  background: #ff4040;
+  color: #fff;
+  transform: scale(1.005);
+  box-shadow: 0 0 18px rgba(255, 0, 0, 0.7);
+}
+
+/* 🖼️ Картинка товара */
+.liked-img-box {
+  height: 400px;
+  background: #141414;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.liked-img-box img {
+  width: 85%;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.liked-card:hover img {
+  transform: scale(1.01);
+}
+
+/* 📋 Информация */
+.liked-info {
+  text-align: center;
+  padding: 25px;
+}
+
+.liked-info h3 {
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.liked-price {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #ff4040;
+  margin-bottom: 10px;
+}
+
+.liked-installment {
+  font-size: 1rem;
+  color: #aaa;
+  margin-bottom: 18px;
+}
+
+/* 🔘 Кнопка "Подробнее" */
+.liked-btn {
+  background: linear-gradient(135deg, #ff4040, #b00000);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 24px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.liked-btn:hover {
+  background: linear-gradient(135deg, #ff0000, #6a0000);
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+  transform: translateY(-2px);
+}
+
+/* 🚫 Пустое состояние */
+.liked-empty {
+  width: 100%;
+  padding-top: 100px;
+  height: 500px;
+  text-align: center;
+  color: #fff;
+  margin-top: 180px;
+}
+
+.liked-empty-icon {
+  font-size: 4.5rem;
+  color: #ff4040;
+  margin-bottom: 15px;
+  animation: pulse 2s infinite;
+}
+
+/* 🎞️ Анимация появления */
+.fade-in {
+  animation: fadeIn 0.7s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* 🛠 Убираем синий фон на странице избранного */
+body,
+.liked-wrapper.dark {
+  background: linear-gradient(180deg, #000 0%, #0a0a0d 100%) !important;
+}
+
+/* Если в проекте есть header/nav с фоном */
+header,
+nav {
+  background: none !important;
+  box-shadow: none !important;
+}

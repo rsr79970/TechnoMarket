@@ -1,0 +1,36 @@
+.head{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60px;
+  padding: 10px; 
+  background-color: black;
+}
+.logo{
+  color: white;
+  font-size: 30px;
+}
+.nav{
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+a{
+  text-decoration: none;
+  color: white;
+  position: relative;
+}
+.nav_li a::before{
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background-color: white;
+  transition: all 0.3s ease-in-out;
+  border-right: 10px;
+}
+a:hover::before{
+  width: 100%;
+}

@@ -1,0 +1,211 @@
+/* 🌙 TechnoMarket Dark Theme */
+.details-page {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 25px;
+  font-family: "Inter", sans-serif;
+  color: #e5e7eb;
+  background: radial-gradient(circle at top left, #0d1117, #0b0f14 70%);
+  border-radius: 16px;
+  transition: all 0.4s ease;
+}
+
+/* 🔙 Кнопка назад */
+.back-btn {
+  background: transparent;
+  border: none;
+  color: #9ca3af;
+  font-size: 18px;
+  margin-bottom: 35px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: 0.3s ease;
+}
+.back-btn:hover {
+  color: #00aaff;
+  transform: translateX(-5px);
+}
+
+/* 🧠 Карточка деталей */
+.details-card {
+  display: flex;
+  flex-wrap: wrap;
+  background: rgba(17, 24, 39, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+.details-card:hover {
+  box-shadow: 0 18px 50px rgba(0, 170, 255, 0.15);
+}
+
+/* 📸 Левая часть (фото) */
+.image-side {
+  flex: 1;
+  min-width: 350px;
+  background: linear-gradient(145deg, #1a1f27, #0f141b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px;
+}
+.details-img {
+  width: 85%;
+  max-width: 420px;
+  border-radius: 14px;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 20px rgba(0, 170, 255, 0.15);
+}
+.details-img:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 30px rgba(0, 170, 255, 0.25);
+}
+
+/* 📋 Правая часть (описание) */
+.info-side {
+  flex: 1;
+  padding: 40px 35px;
+  min-width: 340px;
+}
+
+/* 🏷️ Название + лайк */
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.title-row h1 {
+  font-size: 30px;
+  margin: 0;
+  color: #f1f5f9;
+  font-weight: 700;
+}
+.like-btn {
+  cursor: pointer;
+  font-size: 26px;
+  color: #6b7280;
+  transition: 0.3s ease;
+}
+.like-btn.active {
+  color: #ff3b5c;
+  transform: scale(1.15);
+}
+.like-btn:hover {
+  color: #ff3b5c;
+  transform: scale(1.1);
+}
+
+/* 💵 Цена */
+.price {
+  font-size: 28px;
+  font-weight: 700;
+  color: #00aaff;
+  margin: 25px 0 15px;
+  text-shadow: 0 0 10px rgba(0, 170, 255, 0.5);
+}
+
+/* 🧾 Описание */
+.desc {
+  font-size: 16.5px;
+  line-height: 1.7;
+  color: #cbd5e1;
+  margin-bottom: 35px;
+  white-space: pre-line;
+}
+
+/* 🛒 Кнопка */
+.add-btn {
+  background: linear-gradient(135deg, #00aaff, #0077ff);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 30px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.35s ease;
+  box-shadow: 0 8px 25px rgba(0, 170, 255, 0.2);
+}
+.add-btn:hover {
+  background: linear-gradient(135deg, #0095ff, #0060d1);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 170, 255, 0.3);
+}
+
+/* 🧩 Похожие товары */
+.related {
+  margin-top: 70px;
+}
+.related h2 {
+  font-size: 24px;
+  margin-bottom: 30px;
+  color: #e5e7eb;
+  font-weight: 600;
+  text-align: center;
+  text-shadow: 0 0 15px rgba(0, 170, 255, 0.25);
+}
+
+/* 🛍️ Сетка похожих */
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 28px;
+}
+
+/* 🎯 Карточка похожего */
+.related-item {
+  background: linear-gradient(145deg, #1a1f27, #0f141b);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  text-align: center;
+  padding: 22px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.related-item:hover {
+  transform: translateY(-6px);
+  border-color: rgba(0, 170, 255, 0.3);
+  box-shadow: 0 10px 35px rgba(0, 170, 255, 0.25);
+}
+.related-item img {
+  width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+.related-item:hover img {
+  transform: scale(1.05);
+}
+.related-item h3 {
+  font-size: 17px;
+  color: #f3f4f6;
+  margin: 6px 0;
+}
+.related-item p {
+  color: #00aaff;
+  font-weight: 600;
+  margin-top: 3px;
+  text-shadow: 0 0 10px rgba(0, 170, 255, 0.4);
+}
+
+/* 📱 Адаптив */
+@media (max-width: 768px) {
+  .details-card {
+    flex-direction: column;
+  }
+  .info-side {
+    padding: 25px 20px;
+  }
+  .details-img {
+    max-width: 300px;
+  }
+  .add-btn {
+    width: 100%;
+  }
+}
